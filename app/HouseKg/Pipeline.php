@@ -80,6 +80,10 @@ class Pipeline
 
         $html = $client->fetchSearch($searchPath, $params, 1);
         $pages = $this->parser->lastPageNumber($html);
+        $firstCards = $this->parser->parseSearchPage($html, rtrim((string) config('house.base_url'), '/') ?: Parser::BASE_URL);
+        if (count($firstCards) < 10) {
+            $pages = 1;
+        }
         Log::info("страниц в выдаче: {$pages}");
 
         for ($page = 1; $page <= $pages; $page++) {
@@ -87,7 +91,7 @@ class Pipeline
                 $html = $client->fetchSearch($searchPath, $params, $page);
             }
             $base = rtrim((string) config('house.base_url'), '/') ?: Parser::BASE_URL;
-            $cards = $this->parser->parseSearchPage($html, $base);
+            $cards = $page === 1 ? $firstCards : $this->parser->parseSearchPage($html, $base);
             Log::info("страница {$page}/{$pages}: карточек ".count($cards));
             array_push($allCards, ...$cards);
         }

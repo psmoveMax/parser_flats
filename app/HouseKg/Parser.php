@@ -77,7 +77,7 @@ class Parser
     {
         $crawler = new Crawler($html);
         $last = 1;
-        $crawler->filter('a.page-link')->each(function (Crawler $a) use (&$last) {
+        $crawler->filter('.pagination a.page-link')->each(function (Crawler $a) use (&$last) {
             $page = $a->attr('data-page');
             $n = $this->digits($page !== null && $page !== '' ? $page : $a->text(''));
             if ($n !== null && $n > $last) {
