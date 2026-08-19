@@ -1,0 +1,1352 @@
+[
+  {
+    "child_id": "177",
+    "name": "69-га",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "122",
+    "name": "Азия Молл",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "133",
+    "name": "Ак Кеме",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "57",
+    "name": "Ак-Орго ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "234",
+    "name": "Ак-Ордо 3 ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "56",
+    "name": "Ак-Ордо ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "150",
+    "name": "Академия Наук",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "238",
+    "name": "Ала-Тоо 3 ж-м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "48",
+    "name": "Ала-Тоо м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "55",
+    "name": "Арча-Бешик ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "92",
+    "name": "БГУ",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "166",
+    "name": "Баха",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "44",
+    "name": "Верхний Джал м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "167",
+    "name": "Гагарина",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "96",
+    "name": "Госрегистр",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "86",
+    "name": "Джал 15 м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "66",
+    "name": "Джал-23 м-н (Нижний Джал)",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "47",
+    "name": "Джал-29 м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "63",
+    "name": "Джал-30 м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "164",
+    "name": "Джальская больница",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "180",
+    "name": "Завод Кока-Кола",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "131",
+    "name": "Ипподром",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "178",
+    "name": "Калыка Акиева - Льва Толстого",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "85",
+    "name": "Киргизия 1 ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "50",
+    "name": "Киргизия-2 м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "87",
+    "name": "Кызыл-Аскер ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "179",
+    "name": "Лущихина - Льва Толстого",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "144",
+    "name": "Молодая Гвардия",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "165",
+    "name": "Московская - Белинка",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "168",
+    "name": "Московская - Уметалиева",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "59",
+    "name": "Орок ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "109",
+    "name": "Ошский рынок",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "54",
+    "name": "Пишпек ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "53",
+    "name": "Рабочий Городок",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "225",
+    "name": "СК. Тоо-Жели",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "243",
+    "name": "Сейил, жилой комплекс",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "45",
+    "name": "Средний Джал м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "132",
+    "name": "Старый аэропорт",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "49",
+    "name": "Тенир-Тоо м-н",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "116",
+    "name": "Филармония",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "119",
+    "name": "Шлагбаум",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "58",
+    "name": "Ынтымак ж/м",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "176",
+    "name": "ж/м Ала-Арча 2",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "202",
+    "name": "с. Верхний Орок",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "224",
+    "name": "с. Джал",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "222",
+    "name": "с. Калтар",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "221",
+    "name": "с. Кашка-Баш",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "203",
+    "name": "с. Нижний Орок",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "200",
+    "name": "с. Новопавловка",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "52",
+    "name": "с. Орто-Сай",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "223",
+    "name": "с. Сарбан",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "220",
+    "name": "с. Селекционное",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "51",
+    "name": "с. Чон-Арык",
+    "parent_id": "5",
+    "parent_name": "Ленинский район"
+  },
+  {
+    "child_id": "8",
+    "name": "10 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "9",
+    "name": "11 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "10",
+    "name": "12 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "1",
+    "name": "3 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "2",
+    "name": "4 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "3",
+    "name": "5 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "4",
+    "name": "6 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "5",
+    "name": "7 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "6",
+    "name": "8 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "7",
+    "name": "9 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "141",
+    "name": "АУЦА",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "90",
+    "name": "АЮ Grand",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "226",
+    "name": "Айкол (с. Кок-Джар)",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "240",
+    "name": "Ала-Арча 3",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "175",
+    "name": "Ала-Арча ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "159",
+    "name": "Алматинка - Магистраль",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "22",
+    "name": "Алтын-Ордо ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "227",
+    "name": "Анар-Бак ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "11",
+    "name": "Асанбай м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "235",
+    "name": "Ахунбаева-Достоевского",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "192",
+    "name": "Восточная Промзона",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "158",
+    "name": "Ген прокуратура",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "182",
+    "name": "Горького - Алма-Атинская",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "69",
+    "name": "Жилгородок Ницца",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "21",
+    "name": "Жилгородок Совмина ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "102",
+    "name": "КГУСТА",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "157",
+    "name": "Кара Дарыя",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "17",
+    "name": "Кара-Жыгач ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "151",
+    "name": "Карла Маркса",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "16",
+    "name": "Кок-Жар ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "13",
+    "name": "Кок-Жар м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "181",
+    "name": "Кулатова- Матросова",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "145",
+    "name": "Магистраль",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "152",
+    "name": "Матросова",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "107",
+    "name": "Мед. академия",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "108",
+    "name": "Ортосайский рынок",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "207",
+    "name": "Оскон-Ордо ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "125",
+    "name": "Парк Ататюрк",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "236",
+    "name": "Полицейский городок м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "239",
+    "name": "Проспект Айтматова",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "20",
+    "name": "Рухий Мурас ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "161",
+    "name": "Советская - Скрябина",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "113",
+    "name": "Таш Рабат",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "18",
+    "name": "Токольдош ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "241",
+    "name": "Тунгуч 44",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "12",
+    "name": "Тунгуч м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "14",
+    "name": "Улан м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "15",
+    "name": "Улан-2 м-н",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "19",
+    "name": "Учкун-2 ж/м",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "154",
+    "name": "Физкультурный",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "183",
+    "name": "Чокана Валиханова - Исакеева",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "205",
+    "name": "с. Кок-Джар",
+    "parent_id": "2",
+    "parent_name": "Октябрьский район"
+  },
+  {
+    "child_id": "147",
+    "name": "1000 мелочей",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "74",
+    "name": "110 квартал ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "120",
+    "name": "VEFA",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "146",
+    "name": "Ак Эмир рынок",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "32",
+    "name": "Ак-Босого ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "28",
+    "name": "Алтын-Бешик ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "27",
+    "name": "Алтын-Казык ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "29",
+    "name": "Аска-Таш ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "233",
+    "name": "Ата Журт",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "73",
+    "name": "Балбан-Таймаш ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "121",
+    "name": "Бишкек-Парк",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "197",
+    "name": "Боталиева - Тулебердиева",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "149",
+    "name": "Вечерка",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "155",
+    "name": "Военторг",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "162",
+    "name": "Горького - Панфилова",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "127",
+    "name": "Дворец спорта",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "174",
+    "name": "Ден Сяопина - Фучика",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "99",
+    "name": "Достук",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "23",
+    "name": "Достук м-н",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "124",
+    "name": "Душанбинка",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "138",
+    "name": "ЖД вокзал",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "100",
+    "name": "Западный автовокзал",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "123",
+    "name": "Золотой квадрат",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "171",
+    "name": "КНУ",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "230",
+    "name": "Калыс-Ордо 2",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "30",
+    "name": "Калыс-Ордо ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "25",
+    "name": "Касым ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "72",
+    "name": "Керемет ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "26",
+    "name": "Колмо ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "156",
+    "name": "Космос",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "104",
+    "name": "Кудайберген",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "75",
+    "name": "Маданият ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "199",
+    "name": "Манаса-Кудрука",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "196",
+    "name": "Махатма Ганди - БЧК",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "89",
+    "name": "Моссовет",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "31",
+    "name": "Мурас-Ордо ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "128",
+    "name": "Парк Панфилова/Спартак",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "148",
+    "name": "Площадь Победы",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "110",
+    "name": "Политех",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "76",
+    "name": "Салам-Алик ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "139",
+    "name": "Сквер Тоголок Молдо",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "33",
+    "name": "Тендик ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "195",
+    "name": "Тоголок Молдо - Щербакова",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "187",
+    "name": "Тоголок-Молдо - БЧК",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "237",
+    "name": "Тынчтык м-н",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "204",
+    "name": "Умут ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "70",
+    "name": "Хабитат ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "71",
+    "name": "Щербакова ж/м",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "24",
+    "name": "Юг-2 м-н",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "228",
+    "name": "ж/м Учкун-2 (Аэропорт)",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "219",
+    "name": "с. Дача СУ",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "209",
+    "name": "с. Достук",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "232",
+    "name": "с. Кернивоз",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "231",
+    "name": "с. Лесное",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "106",
+    "name": "с. Маевка",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "216",
+    "name": "с. Озёрное",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "201",
+    "name": "с. Пригородное",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "217",
+    "name": "с. Степное",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "218",
+    "name": "с. Учкун",
+    "parent_id": "3",
+    "parent_name": "Первомайский район"
+  },
+  {
+    "child_id": "242",
+    "name": "Айкол (с. Лебединовка)",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "39",
+    "name": "Ак-Бата ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "61",
+    "name": "Ак-Жар ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "62",
+    "name": "Ак-Тилек 2 ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "41",
+    "name": "Ак-Тилек ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "193",
+    "name": "Академия МВД",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "35",
+    "name": "Аламедин-1 м-н",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "91",
+    "name": "Аламединский рынок",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "43",
+    "name": "Бакай-Ата ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "36",
+    "name": "Восток-5 м-н",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "93",
+    "name": "Восточный автовокзал",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "95",
+    "name": "Гоин",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "82",
+    "name": "Городок строителей",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "81",
+    "name": "Городок энергетиков",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "184",
+    "name": "Дзержинского - Куренкеева",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "84",
+    "name": "Дордой 2 ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "135",
+    "name": "Дордой Плаза",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "42",
+    "name": "Дордой ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "173",
+    "name": "Жибек-Жолу - Лермонтова",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "79",
+    "name": "Кайынды ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "229",
+    "name": "Карагачевая роща",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "101",
+    "name": "Карпинка",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "37",
+    "name": "Келечек ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "78",
+    "name": "Керамическая ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "83",
+    "name": "Керченский ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "191",
+    "name": "Кожзавод",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "137",
+    "name": "Комфорт",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "60",
+    "name": "Красный Строитель 2 ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "34",
+    "name": "Красный Строитель ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "130",
+    "name": "Кузнечная крепость",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "206",
+    "name": "Лебединовка",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "105",
+    "name": "Мадина",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "170",
+    "name": "Нижний Токольдош",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "172",
+    "name": "Орозбекова - Жибек-Жолу",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "186",
+    "name": "Советская - БЧК",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "185",
+    "name": "Советская - Куренкеева",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "189",
+    "name": "Советская - Щербакова",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "215",
+    "name": "Станционный",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "160",
+    "name": "Старый толчок",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "114",
+    "name": "ТЭЦ",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "112",
+    "name": "Таатан",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "188",
+    "name": "Табачка",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "194",
+    "name": "Тоголок молдо- Куренкеева",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "198",
+    "name": "Туберкулезная больница",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "38",
+    "name": "Учкун ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "67",
+    "name": "Учкун м-н",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "118",
+    "name": "ЦУМ",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "129",
+    "name": "Центральная мечеть",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "117",
+    "name": "Церковь",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "126",
+    "name": "Цирк/Дворец бракосочетания",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "80",
+    "name": "Чалбай ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "169",
+    "name": "Чуй - Алматинка",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "190",
+    "name": "Элебесова - Фере (Турбаза)",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "40",
+    "name": "Эне-Сай ж/м",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "163",
+    "name": "Юбилейка",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "211",
+    "name": "ж/м Биримдик Кут",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "214",
+    "name": "с. Аламудун",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "213",
+    "name": "с. Восток",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "210",
+    "name": "с. Мыкан",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "208",
+    "name": "с. Нижняя Ала-Арча",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  },
+  {
+    "child_id": "212",
+    "name": "с. Садовое",
+    "parent_id": "4",
+    "parent_name": "Свердловский район"
+  }
+]
