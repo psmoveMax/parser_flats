@@ -19,6 +19,7 @@
     </source>
     <php>
         <env name="APP_ENV" value="testing"/>
+        <env name="APP_KEY" value="base64:2fl+XRVNL5Zt8twuYSmGP/EjgkwRkez0Lt2HYXvSVgo="/>
         <env name="APP_MAINTENANCE_DRIVER" value="file"/>
         <env name="BCRYPT_ROUNDS" value="4"/>
         <env name="BROADCAST_CONNECTION" value="null"/>
@@ -32,5 +33,10 @@
         <env name="PULSE_ENABLED" value="false"/>
         <env name="TELESCOPE_ENABLED" value="false"/>
         <env name="NIGHTWATCH_ENABLED" value="false"/>
+        <env name="ADMIN_PASSWORD" value="test-pass"/>
+        <env name="TELEGRAM_ENABLED" value="false"/>
+        <env name="TELEGRAM_BOT_TOKEN" value=""/>
+        <env name="HOUSE_DELAY_SEC" value="0"/>
+        <env name="HOUSE_FETCH_DETAILS" value="false"/>
     </php>
 </phpunit>
