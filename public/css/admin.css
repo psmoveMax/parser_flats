@@ -135,3 +135,90 @@ input, select {
   .main { padding: 16px; }
   .form-grid { grid-template-columns: 1fr; }
 }
+
+.district-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 16px;
+  align-items: start;
+}
+.district-map-col { min-width: 0; }
+.map-toolbar {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  margin-bottom: 10px;
+}
+.map-toolbar .chk {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; color: var(--muted); user-select: none;
+}
+.map-frame {
+  height: min(72vh, 740px);
+  min-height: 420px;
+  padding: 0;
+  overflow: hidden;
+}
+.map-legend {
+  display: flex; flex-wrap: wrap; gap: 10px 16px;
+  margin-top: 10px; font-size: 13px;
+}
+.legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.legend-item i {
+  width: 10px; height: 10px; border-radius: 3px; display: inline-block;
+}
+.district-side {
+  max-height: calc(100vh - 88px);
+  overflow: auto;
+  position: sticky;
+  top: 16px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.group-head {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 8px; margin-bottom: 8px;
+}
+.group-head h3 { margin: 0; font-size: 16px; }
+.group-actions { display: flex; gap: 6px; flex-shrink: 0; }
+.chip.is-hidden, .group.is-hidden { display: none; }
+.chip[data-parent-id="5"] { box-shadow: inset 3px 0 0 #234336; }
+.chip[data-parent-id="2"] { box-shadow: inset 3px 0 0 #c45c26; }
+.chip[data-parent-id="3"] { box-shadow: inset 3px 0 0 #3b6a8c; }
+.chip[data-parent-id="4"] { box-shadow: inset 3px 0 0 #b5811a; }
+html.is-map #district-search-form button { display: none; }
+html.is-map .district-side .chip form { display: none; }
+html.is-map .district-side .chip { cursor: pointer; }
+html.is-map .district-side .chip.on { cursor: pointer; }
+.district-label {
+  background: none; border: 0;
+}
+.district-label span {
+  display: inline-block;
+  background: rgba(255, 250, 242, 0.92);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1px 6px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--ink);
+  white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(28, 36, 28, 0.08);
+}
+.district-label.on span {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+  font-weight: 600;
+}
+.district-tip { font-family: "Source Sans 3", "Segoe UI", system-ui, sans-serif; }
+.leaflet-container { font-family: inherit; background: #e7e1d4; }
+.leaflet-popup-content-wrapper {
+  background: var(--panel); border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.leaflet-bar a { color: var(--forest); }
+@media (max-width: 960px) {
+  .district-layout { grid-template-columns: 1fr; }
+  .map-frame { height: 52vh; min-height: 320px; }
+  .district-side { position: static; max-height: none; }
+}

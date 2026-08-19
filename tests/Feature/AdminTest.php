@@ -23,6 +23,22 @@ class AdminTest extends TestCase
         $this->assertSame('КНУ', $knu['name'] ?? null);
         $this->assertSame('Филармония', Catalog::get('116')['name']);
         $this->assertSame('Академия Наук', Catalog::get('150')['name']);
+        $this->assertEqualsWithDelta(42.88521, (float) $knu['lat'], 0.0002);
+        $this->assertEqualsWithDelta(74.584036, (float) $knu['lng'], 0.0002);
+        $this->assertSame('Первомайский район', $knu['parent_name']);
+
+        foreach (Catalog::all() as $item) {
+            $this->assertIsNumeric($item['lat'] ?? null, $item['name']);
+            $this->assertIsNumeric($item['lng'] ?? null, $item['name']);
+        }
+
+        $cells = Catalog::cells();
+        $this->assertSame('FeatureCollection', $cells['type'] ?? null);
+        $this->assertCount(count(Catalog::all()), $cells['features']);
+        $cellIds = array_map(fn ($f) => (string) ($f['properties']['child_id'] ?? ''), $cells['features']);
+        $this->assertContains('171', $cellIds);
+        $this->assertContains('36', Catalog::idsByParent('4'));
+        $this->assertSame('Свердловский район', Catalog::parentName('4'));
     }
 
     public function test_apply_runtime_districts_and_clients(): void
@@ -87,10 +103,28 @@ class AdminTest extends TestCase
         $this->post('/login', ['password' => 'test-pass'])->assertRedirect('/');
         $this->get('/')->assertOk()->assertSee('Сервис');
 
-        $this->get('/districts')->assertOk()->assertSee('КНУ');
+        $this->get('/districts')->assertOk()->assertSee('КНУ')->assertSee('district-map')->assertSee('зоны');
         $this->post('/districts', ['action' => 'add', 'child_id' => '36'])
             ->assertRedirect();
         $this->get('/districts')->assertSee('Восток-5');
+
+        $json = $this->post('/districts', ['action' => 'toggle', 'child_id' => '36'], [
+            'Accept' => 'application/json',
+            'X-Requested-With' => 'XMLHttpRequest',
+        ]);
+        $json->assertOk()->assertJsonPath('ok', true);
+        $this->assertNotContains('36', $json->json('enabled_ids'));
+
+        $this->post('/districts', ['action' => 'add_parent', 'parent_id' => '4'], [
+            'Accept' => 'application/json',
+            'X-Requested-With' => 'XMLHttpRequest',
+        ])->assertOk()->assertJsonPath('ok', true);
+        $this->assertTrue(District::query()->where('child_id', '36')->exists());
+        $this->assertGreaterThan(50, District::query()->count());
+
+        $this->post('/districts', ['action' => 'remove_parent', 'parent_id' => '4'])
+            ->assertRedirect();
+        $this->assertFalse(District::query()->where('child_id', '36')->exists());
 
         $this->post('/clients', ['action' => 'add', 'chat_id' => '999', 'name' => 'тест'])
             ->assertRedirect('/clients');

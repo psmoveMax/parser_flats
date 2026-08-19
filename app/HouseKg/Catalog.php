@@ -6,9 +6,16 @@ class Catalog
 {
     private static ?array $items = null;
 
+    private static ?array $cells = null;
+
     public static function path(): string
     {
         return database_path('data/bishkek_districts.json');
+    }
+
+    public static function cellsPath(): string
+    {
+        return database_path('data/bishkek_district_cells.json');
     }
 
     public static function all(): array
@@ -21,9 +28,24 @@ class Catalog
         return self::$items;
     }
 
+    /**
+     * @return array{type: string, features: list<array<string, mixed>>}
+     */
+    public static function cells(): array
+    {
+        if (self::$cells === null) {
+            $raw = is_file(self::cellsPath()) ? file_get_contents(self::cellsPath()) : false;
+            $decoded = is_string($raw) ? json_decode($raw, true) : null;
+            self::$cells = is_array($decoded) ? $decoded : ['type' => 'FeatureCollection', 'features' => []];
+        }
+
+        return self::$cells;
+    }
+
     public static function forget(): void
     {
         self::$items = null;
+        self::$cells = null;
     }
 
     public static function byChildId(): array
@@ -42,7 +64,34 @@ class Catalog
     }
 
     /**
-     * @return list<array{0: string, 1: string, 2: list<array<string, string>>}>
+     * @return list<string>
+     */
+    public static function idsByParent(string $parentId): array
+    {
+        $parentId = trim($parentId);
+        $ids = [];
+        foreach (self::all() as $item) {
+            if ((string) $item['parent_id'] === $parentId) {
+                $ids[] = (string) $item['child_id'];
+            }
+        }
+
+        return $ids;
+    }
+
+    public static function parentName(string $parentId): string
+    {
+        foreach (self::all() as $item) {
+            if ((string) $item['parent_id'] === trim($parentId)) {
+                return (string) $item['parent_name'];
+            }
+        }
+
+        return '';
+    }
+
+    /**
+     * @return list<array{0: string, 1: string, 2: list<array<string, mixed>>}>
      */
     public static function grouped(): array
     {
