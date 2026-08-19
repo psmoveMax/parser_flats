@@ -26,6 +26,7 @@ Homestead.json
 Homestead.yaml
 Thumbs.db
 secrets.yaml
+AGENTS.md
 /data
 /.venv
 __pycache__/

@@ -69,17 +69,23 @@ class Health
 
         $text = implode("\n", $out);
 
-        return str_contains($text, 'listings:parse') || str_contains($text, 'parser_flats');
+        return str_contains($text, 'listings:parse')
+            || str_contains($text, 'parser_flats')
+            || str_contains($text, 'house-kg-rent/run.sh');
     }
 
     public function adminUnit(): string
     {
-        $out = [];
-        $code = 0;
-        exec('systemctl is-active parser-flats.service 2>/dev/null', $out, $code);
-        $status = trim($out[0] ?? '');
+        foreach (['house-kg-admin.service', 'parser-flats.service'] as $unit) {
+            $out = [];
+            exec('systemctl is-active '.escapeshellarg($unit).' 2>/dev/null', $out);
+            $status = trim($out[0] ?? '');
+            if (in_array($status, ['active', 'inactive', 'failed', 'activating'], true)) {
+                return $status;
+            }
+        }
 
-        return $status !== '' ? $status : 'unknown';
+        return 'unknown';
     }
 
     public function logMtime(): string
