@@ -34,7 +34,6 @@ ADMIN_PASSWORD=...
 TELEGRAM_BOT_TOKEN=...
 ```
 
-Токен бота и пароль админки в git не кладём.
 
 ## Парсер
 
