@@ -36,11 +36,16 @@ class Client
         $this->throttle();
         Log::debug('GET '.$url);
 
-        $response = Http::withHeaders([
+        $pending = Http::withHeaders([
             'User-Agent' => $this->userAgent ?: config('house.user_agent'),
             'Accept' => 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
             'Accept-Language' => 'ru-RU,ru;q=0.9,en;q=0.8',
-        ])->timeout((int) $this->timeoutSec)->get($url, $params);
+        ])->timeout((int) $this->timeoutSec);
+
+        // Http::get($url, []) затирает query string в URL — фильтр house.kg пропадает.
+        $response = $params === []
+            ? $pending->send('GET', $url)
+            : $pending->get($url, $params);
 
         $this->lastRequestAt = microtime(true);
         $response->throw();
@@ -61,12 +66,25 @@ class Client
             $query['page'] = $page;
         }
 
-        return rtrim($this->baseUrl, '/').$searchPath.($query ? '?'.http_build_query($query) : '');
+        $qs = $query ? str_replace('%2C', ',', http_build_query($query)) : '';
+
+        return rtrim($this->baseUrl, '/').$searchPath.($qs !== '' ? '?'.$qs : '');
     }
 
     public function fetchSearch(string $searchPath, array $params, int $page = 1): string
     {
-        return $this->get($this->searchUrl($searchPath, $params, $page));
+        $query = [];
+        foreach ($params as $key => $value) {
+            if ($value === null || $value === '') {
+                continue;
+            }
+            $query[$key] = $value;
+        }
+        if ($page > 1) {
+            $query['page'] = $page;
+        }
+
+        return $this->get(rtrim($this->baseUrl, '/').$searchPath, $query);
     }
 
     public function fetchDetails(string $pathOrUrl): string
